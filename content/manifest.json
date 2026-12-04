@@ -1,8 +1,16 @@
 {
-  "latest": 421,
-  "syncedAt": "2026-12-03T09:41:47.920Z",
-  "total": 421,
+  "latest": 422,
+  "syncedAt": "2026-12-04T11:53:00.928Z",
+  "total": 422,
   "issues": [
+    {
+      "number": 422,
+      "title": "Anthropic 员工如何看待 AI",
+      "date": "2026-12-04",
+      "coverImage": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120203.webp",
+      "summary": "这两天，美国互联网圈子正在热议一段 Anthropic 员工 Tao Lin 的专访（网址1，网址2）。 专访的视频在 YouTube，长达一个小时。我让 AI 整理出了全部访谈文本，翻译成中文，方便查看。 网上很少 Tao Lin 的资料…",
+      "sourceUrl": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html"
+    },
     {
       "number": 421,
       "title": "AI 的疯狂造富",
