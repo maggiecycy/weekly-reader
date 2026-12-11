@@ -1,8 +1,16 @@
 {
-  "latest": 422,
-  "syncedAt": "2026-12-09T22:59:12.075Z",
-  "total": 422,
+  "latest": 423,
+  "syncedAt": "2026-12-11T00:58:03.270Z",
+  "total": 423,
   "issues": [
+    {
+      "number": 423,
+      "title": "密码学发生了什么事",
+      "date": "2026-12-10",
+      "coverImage": "https://cdn.beekka.com/blogimg/asset/202612/bg2026120904.webp",
+      "summary": "本周的头条新闻是，AI 模型破解了加密算法。 加密是互联网通信和数字经济的基础，一旦被破解，后果不堪设想。可想而知，这件事引发了多大的震动和混乱。 问题是，破解的细节语焉不详，各方都不愿多说。到底进展到了哪一步，有多大的破坏性，完整的信息恐…",
+      "sourceUrl": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html"
+    },
     {
       "number": 422,
       "title": "Anthropic 员工如何看待 AI",
