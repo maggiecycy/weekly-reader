@@ -1,8 +1,16 @@
 {
-  "latest": 423,
-  "syncedAt": "2026-12-17T14:48:00.678Z",
-  "total": 423,
+  "latest": 424,
+  "syncedAt": "2026-12-18T02:58:41.646Z",
+  "total": 424,
   "issues": [
+    {
+      "number": 424,
+      "title": "Awesome 仓库不再 awesome",
+      "date": "2026-12-18",
+      "coverImage": "https://cdn.beekka.com/blogimg/asset/202612/bg2026121719.webp",
+      "summary": "大家知道，GitHub 上面有一类特殊仓库，叫做“Awesome xxx”，比如 Awesome Java、Awesome Python、Awesome Rust。 awesome 的意思是“精彩的、绝妙的”。 这类仓库包含了相关领域的精选…",
+      "sourceUrl": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html"
+    },
     {
       "number": 423,
       "title": "密码学发生了什么事",
