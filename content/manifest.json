@@ -1,8 +1,16 @@
 {
-  "latest": 424,
-  "syncedAt": "2026-12-24T15:19:23.694Z",
-  "total": 424,
+  "latest": 425,
+  "syncedAt": "2026-12-25T03:41:57.615Z",
+  "total": 425,
   "issues": [
+    {
+      "number": 425,
+      "title": "数学末日",
+      "date": "2026-12-25",
+      "coverImage": "https://cdn.beekka.com/blogimg/asset/202612/bg2026122406.webp",
+      "summary": "上周，网上出现了一个叫做“数学末日”的网站。 它很简单，页面展示了一个 10 x 10 的方格图。 这些方格代表了2026年年初人类没有解决的最难的100道数学难题。现在是年底，一年过去了，多少道题已经解决了？ 网页上写得很清楚，46道！ …",
+      "sourceUrl": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html"
+    },
     {
       "number": 424,
       "title": "Awesome 仓库不再 awesome",
